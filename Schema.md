@@ -46,6 +46,6 @@
 | updated_at  | datetime  | not null                       |
 * user_id references Users
 * show_id references Shows
-* episode_id references Episodes
+* episode_id references Episodes, but does not include 'not null' because shows can be in the queue and not have queued episodes
 * queued is a boolean referencing if the user added the show or episode to their queue
 * index on [:user_id, :episode_id, show_id]
