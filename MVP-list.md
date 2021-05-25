@@ -14,8 +14,8 @@
 * When clicking on thumbnail will lead to the episode
 
 ## 5. Queue (1 day)
-* Users can press the bookmark button to save an show to the queue
-* Users can press the bookmark button to save a specific episode
+* Users can press the add to queue icon to save an show to the queue
+* Users can press the add to queue icon to save a specific episode
 
 ## 6. Comments (1 day)
 * Users can create/delete/edit a comment on videos
