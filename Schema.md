@@ -49,3 +49,14 @@
 * episode_id references Episodes, but does not include 'not null' because shows can be in the queue and not have queued episodes
 * queued is a boolean referencing if the user added the show or episode to their queue
 * index on [:user_id, :episode_id, show_id]
+
+## Comments
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| body        | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* author_id references users
+* author id is indexed
