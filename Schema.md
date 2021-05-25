@@ -9,16 +9,20 @@
 | session_token   | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+* index on username, unique: true 
+* index on session_token, unique: true 
 
-## Animes
+## Shows
 | column name | data type |          details          |
 |:-----------:|:---------:|:-------------------------:|
 | id          | integer   | not null, primary key     |
 | title       | string    | not null, indexed, unique |
 | description | string    | not null                  |
-| genre       | string    | not null, indexed         |
+| genre       | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+* index on title, unique: true 
+ 
 
 ## Episodes
 | column name | data type |          details          |
@@ -28,14 +32,21 @@
 | description | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+* index on title, unique: true 
 
 ## Queue
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
-| anime_id    | integer   | not null, indexed, foreign key |
+| show_id     | integer   | not null, indexed, foreign key |
 | episode_id  | integer   | not null, indexed, foreign key |
-| favorited   | boolean   | not null, default false        |
+| queued      | boolean   | not null, default false        |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+* user_id references users
+* show_id references shows
+* episode_id references episodes
+* user_id references users
+* queued is a boolean referencing if the user added the show or episode to their queue
+* index on [:user_id, :episode_id, show_id]
