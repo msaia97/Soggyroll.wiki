@@ -18,7 +18,7 @@
 * Users can press the bookmark button to save a specific episode
 
 ## 6. Comments (1 day)
-* Users can leave a comment on videos
+* Users can create/delete/edit a comment on videos
 
 ## 7. Production README (0.5 days)
 
