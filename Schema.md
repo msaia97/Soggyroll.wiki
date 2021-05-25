@@ -21,20 +21,18 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 * index on title, unique: true 
-* index on title, unique: true 
  
 
 ## Episodes
-| column name | data type |          details               |
-|:-----------:|:---------:|:------------------------------:|
-| id          | integer   | not null, primary key          |
-| episode_id  | integer   | not null, indexed, foreign key |
-| title       | string    | not null, indexed, unique      |
-| description | string    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name | data type |          details          |
+|:-----------:|:---------:|:-------------------------:|
+| id          | integer   | not null, primary key     |
+| title       | string    | not null, indexed, unique |
+| description | string    | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 * index on title, unique: true 
-* episode_id is a foreign key connecting to Shows
+
 
 ## Queue
 | column name | data type |             details            |
@@ -42,12 +40,12 @@
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | show_id     | integer   | not null, indexed, foreign key |
-| episode_id  | integer   | indexed                        |
+| episode_id  | integer   | indexed, foreign key           |
 | queued      | boolean   | not null, default false        |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * user_id references Users
 * show_id references Shows
-* episode_id references Episodes(not the foreign key)
+* episode_id references Episodes
 * queued is a boolean referencing if the user added the show or episode to their queue
 * index on [:user_id, :episode_id, show_id]
