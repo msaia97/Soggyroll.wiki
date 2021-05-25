@@ -13,11 +13,11 @@
 * Users can choose an episode that has a thumbnail 
 * When clicking on thumbnail will lead to the episode
 
-## 5. Queue (1 day)
+## 5. Queue (2 day)
 * Users can press the add to queue icon to save an show to the queue
 * Users can press the add to queue icon to save a specific episode
 
-## 6. Comments (1 day)
+## 6. Comments (2 day)
 * Users can create/delete/edit a comment on videos
 
 ## 7. Production README (0.5 days)
