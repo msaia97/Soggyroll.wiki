@@ -17,13 +17,20 @@
 * Users can press the add to queue icon to save an show to the queue
 * Users can press the add to queue icon to save a specific episode
 
-## 6. Comments (2 day)
-* Users can create/delete/edit a comment on videos
+## 6. Search (2 day)
+* Users can use the search bar to find available animes
+* it will prefill and change according to the input
+
 
 ## 7. Production README (0.5 days)
 
-## 8. Bonus: Rating
+## 8. Bonus:Comments (2 day)
+* Users can create/delete/edit a comment on videos
+
+## 9. Bonus: Rating
 * Users can rate an show from 1 to 5 stars
+
+
 
 
 
