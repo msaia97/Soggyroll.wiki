@@ -9,7 +9,7 @@
 * Users can see the variety of shows on the site
 * User can hover over a title to get more information about it
 
-## 4. Episodes in show (1 day)
+## 4. Episodes in show (2 day)
 * Users can choose an episode that has a thumbnail 
 * When clicking on thumbnail will lead to the episode
 
