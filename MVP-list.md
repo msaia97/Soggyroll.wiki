@@ -1,3 +1,5 @@
+Soggyroll is a Crunchyroll clone that allows user to search for their favorite anime and watch episodes of it.
+
 ## 1. Hosting on Heroku
 
 ## 2. New account creations, login, and demo login (2 days)
