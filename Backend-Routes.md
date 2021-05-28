@@ -8,18 +8,18 @@
 
 ### session
 * `POST /api/session` - log in
-* DELETE /api/session - log out
+* `DELETE /api/session` - log out
 
 ### shows
-* GET /api/shows - returns relevant shows
-* GET /api/show/:id - returns a show
+* `GET /api/shows` - returns relevant shows
+* `GET /api/show/:id` - returns a show
 
 ### episodes
-* GET /api/episodes - returns relevant episodes
-* GET /api/episodes/:id - returns a episode
+* `GET /api/episodes` - returns relevant episodes
+* `GET /api/episodes/:id` - returns a episode
 
 ### queue
-* GET /api/queue - returns relevant episodes or shows in the queue
-* POST /api/queue - adds an episode or show to the queue
-* DELETE /api/queue/:id - removes an episode from the queue
+* `GET /api/queue` - returns relevant episodes or shows in the queue
+* `POST /api/queue` - adds an episode or show to the queue
+* `DELETE /api/queue/:id` - removes an episode from the queue
 
