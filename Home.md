@@ -1,5 +1,7 @@
 Welcome to the Soggyroll wiki!
 
+Check out the site! [Soggyroll.com](https://www.crunchyroll.com/)
+
 * [MVP List](https://github.com/msaia97/Soggyroll/wiki/MVP-list)
 * [Schema](https://github.com/msaia97/Soggyroll/wiki/Schema)
 * [Sample State](https://github.com/msaia97/Soggyroll/wiki/Sample-State)
