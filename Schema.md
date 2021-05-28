@@ -1,7 +1,7 @@
 # Schema
 
-## users
-| Column name     | data type | details                   |
+## `users`
+| `column_name`   |`data_type`| `details`               |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -13,7 +13,7 @@
 * index on session_token, unique: true 
 
 ## shows
-| column name | data type |          details          |
+| `column_name`| `data_type` |          `details`          |
 |:-----------:|:---------:|:-------------------------:|
 | id          | integer   | not null, primary key     |
 | title       | string    | not null, indexed, unique |
