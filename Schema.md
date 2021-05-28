@@ -1,6 +1,6 @@
 # Schema
 
-## Users
+## users
 | Column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -12,7 +12,7 @@
 * index on username, unique: true 
 * index on session_token, unique: true 
 
-## Shows
+## shows
 | column name | data type |          details          |
 |:-----------:|:---------:|:-------------------------:|
 | id          | integer   | not null, primary key     |
@@ -21,26 +21,30 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 * index on title, unique: true 
+* is connected to episodes through video_id
  
 
-## Episodes
-| column name | data type |          details          |
-|:-----------:|:---------:|:-------------------------:|
-| id          | integer   | not null, primary key     |
-| title       | string    | not null, indexed, unique |
-| description | string    | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+## episodes
+| column name | data type |          details               |
+|:-----------:|:---------:|:------------------------------:|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null, indexed, unique      |
+| description | string    | not null                       |
+| `video_id`  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 * index on title, unique: true 
+* index on video_id 
+* video_id references shows and is connected to them
 
 
-## Queue
+## queue
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| show_id     | integer   | not null, indexed, foreign key |
-| episode_id  | integer   | indexed, foreign key           |
+| `user_id`   | integer   | not null, indexed, foreign key |
+| `show_id`   | integer   | not null, indexed, foreign key |
+| `episode_id`| integer   | indexed, foreign key           |
 | queued      | boolean   | not null, default false        |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -50,11 +54,11 @@
 * queued is a boolean referencing if the user added the show or episode to their queue
 * index on [:user_id, :episode_id, show_id]
 
-## Comments
+## comments
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| author_id   | integer   | not null, indexed, foreign key |
+| `author_id` | integer   | not null, indexed, foreign key |
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
