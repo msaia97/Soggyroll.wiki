@@ -2,7 +2,14 @@
   - `Splash`
 - `/login`
   - `SessionForm`
--  `/signup`
+- `/signup`
   - `SessionForm`
-- `showLibrary`
-  - `
+- `/users/:userId`
+  - `ProfileComponent`
+    - `Queue`
+      - `ShowId`
+      - `EpisodeId`
+- `/shows`
+  - `ShowIndex`
+- `/episodes/videoId`
+  - `VideoForm`
