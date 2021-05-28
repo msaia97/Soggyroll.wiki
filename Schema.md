@@ -12,7 +12,7 @@
 * index on username, unique: true 
 * index on session_token, unique: true 
 
-## shows
+## `shows`
 | `column_name`| `data_type` |          `details`          |
 |:-----------:|:---------:|:-------------------------:|
 | id          | integer   | not null, primary key     |
@@ -24,8 +24,8 @@
 * is connected to episodes through video_id
  
 
-## episodes
-| column name | data type |          details               |
+## `episodes`
+| `column name` | `data_type` |          `details`              |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null, indexed, unique      |
@@ -38,8 +38,8 @@
 * video_id references shows and is connected to them
 
 
-## queue
-| column name | data type |             details            |
+## `queue`
+| `column_name` | `data_type` |             `details`      |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | `user_id`   | integer   | not null, indexed, foreign key |
@@ -54,8 +54,8 @@
 * queued is a boolean referencing if the user added the show or episode to their queue
 * index on [:user_id, :episode_id, show_id]
 
-## comments
-| column name | data type | details                        |
+## `comments`
+| `column_name` | `data_type` | `details`                   |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | `author_id` | integer   | not null, indexed, foreign key |
