@@ -1,6 +1,6 @@
 Welcome to the Soggyroll wiki!
 
-Check out the site! [Soggyroll.com](https://www.crunchyroll.com/)
+Check out the site! [Soggyroll.com](https://soggyroll.herokuapp.com/#/)
 
 * [MVP List](https://github.com/msaia97/Soggyroll/wiki/MVP-list)
 * [Schema](https://github.com/msaia97/Soggyroll/wiki/Schema)
